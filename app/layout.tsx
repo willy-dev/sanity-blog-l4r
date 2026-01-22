@@ -35,8 +35,8 @@ export default function RootLayout({
   children: React.ReactNode;
 }>) {
   return (
-    <html lang="en" className={`${geistSans.variable} ${jetBrainsMono.variable} ${openSans.variable} ${geistMono.variable}`}>
-      <body>
+    <html lang="en">
+      <body className={`${geistSans.variable} ${jetBrainsMono.variable} ${openSans.variable} ${geistMono.variable}`}>
         <ThemeProvider
             attribute="class"
             defaultTheme="system"
